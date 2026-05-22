@@ -1,0 +1,141 @@
+/* Specifications Section */
+.specs-section {
+    padding: 5rem 0;
+    background-color: var(--color-light-gray);
+}
+
+.specs-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    padding: 0.8rem 1.5rem;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    color: var(--color-text-light);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 0 0.5rem;
+}
+
+.tab-btn.active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-secondary);
+}
+
+.tab-btn:hover:not(.active) {
+    color: var(--color-primary);
+}
+
+.specs-content {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.specs-details {
+    display: none;
+}
+
+.specs-details.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.specs-overview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.specs-overview img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.specs-highlights {
+    padding: 1rem;
+}
+
+.specs-highlights h3 {
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.key-specs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.spec-item {
+    display: flex;
+    align-items: center;
+    background: var(--color-light);
+    padding: 0.8rem;
+    border-radius: 5px;
+}
+
+.spec-item i {
+    margin-right: 0.5rem;
+    color: var(--color-secondary);
+}
+
+.specs-table {
+    margin-top: 2rem;
+}
+
+.specs-table h4 {
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+}
+
+.specs-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.specs-table th, .specs-table td {
+    padding: 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-light-gray);
+}
+
+.specs-table th {
+    width: 30%;
+    color: var(--color-primary);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .specs-overview {
+        grid-template-columns: 1fr;
+    }
+    
+    .tab-btn {
+        margin: 0.3rem;
+        padding: 0.6rem 1rem;
+    }
+}

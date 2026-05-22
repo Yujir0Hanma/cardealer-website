@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Car | AutoNation</title>
+    <link rel="stylesheet" href="styles/home_style.css">
+    <link rel="stylesheet" href="styles/booking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-car"></i>
+                <span>AutoNation</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="booking.html" class="active">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="colorblind-toggle">
+            <button id="colorblindToggle" class="cb-toggle-btn" aria-label="Toggle colorblind mode">
+                <span class="cb-icon">
+                    <i class="fas fa-eye"></i>
+                </span>
+                <span class="cb-label">Colorblind Mode</span>
+            </button>
+        </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="booking-hero">
+        <div class="container hero-content">
+            <h1>Book Your Dream Car</h1>
+            <p>Reserve your vehicle today for pickup or delivery</p>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-steps">
+                <div class="step active" data-step="1">
+                    <span>1</span>
+                    <p>Select Vehicle</p>
+                </div>
+                <div class="step" data-step="2">
+                    <span>2</span>
+                    <p>Your Details</p>
+                </div>
+                <div class="step" data-step="3">
+                    <span>3</span>
+                    <p>Confirmation</p>
+                </div>
+            </div>
+
+            <form id="bookingForm" class="booking-form">
+                <!-- Step 1: Vehicle Selection -->
+                <div class="form-step active" data-step="1">
+                    <h2>Select Your Vehicle</h2>
+                    <div class="vehicle-grid" id="vehicleOptions">
+                        <!-- Dynamically populated from inventory -->
+                    </div>
+                    <div class="form-navigation">
+                        <button type="button" class="btn next-btn">Next</button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Customer Details -->
+                <div class="form-step" data-step="2">
+                    <h2>Your Information</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="idNumber">ID/Passport Number *</label>
+                            <input type="text" id="idNumber" name="idNumber" required>
+                            <span class="error-message" id="idError"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pickupDate">Pickup Date *</label>
+                            <input type="date" id="pickupDate" name="pickupDate" required>
+                            <span class="error-message" id="dateError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickupLocation">Pickup Location *</label>
+                            <select id="pickupLocation" name="pickupLocation" required>
+                                <option value="">Select location</option>
+                                <option value="kuala-lumpur">Kuala Lumpur Showroom</option>
+                                <option value="petaling-jaya">Petaling Jaya Branch</option>
+                                <option value="penang">Penang Outlet</option>
+                                <option value="johor-bahru">Johor Bahru Center</option>
+                            </select>
+                            <span class="error-message" id="locationError"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="specialRequests">Special Requests</label>
+                        <textarea id="specialRequests" name="specialRequests" rows="3"></textarea>
+                    </div>
+                    <div class="form-navigation">
+                        <button type="button" class="btn prev-btn">Previous</button>
+                        <button type="button" class="btn next-btn">Next</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Confirmation -->
+                <div class="form-step" data-step="3">
+                    <h2>Confirm Your Booking</h2>
+                    <div class="confirmation-details">
+                        <div class="vehicle-summary">
+                            <h3>Vehicle Selected</h3>
+                            <div id="selectedVehicleDisplay"></div>
+                        </div>
+                        <div class="customer-summary">
+                            <h3>Your Details</h3>
+                            <div id="customerDetailsDisplay"></div>
+                        </div>
+                        <div class="terms-agreement">
+                            <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                            <label for="agreeTerms">I agree to the <a href="terms.html" target="_blank">Terms & Conditions</a> and <a href="privacy.html" target="_blank">Privacy Policy</a></label>
+                            <span class="error-message" id="termsError"></span>
+                        </div>
+                    </div>
+                    <div class="form-navigation">
+                        <button type="button" class="btn prev-btn">Previous</button>
+                        <button type="submit" class="btn submit-btn">Confirm Booking</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Booking Benefits Section -->
+    <section class="benefits section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Book With Us?</h2>
+                <p>Experience the AutoNation advantage</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Fully Insured</h3>
+                    <p>All rentals include comprehensive insurance coverage</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>We'll match any competitor's price for the same vehicle</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Flexible Rental Periods</h3>
+                    <p>Daily, weekly, or monthly rentals to suit your needs</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3>Unlimited Mileage</h3>
+                    <p>Drive without worrying about distance limits</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-car"></i>
+                        <span>AutoNation</span>
+                    </div>
+                    <p>Premium car dealership offering the best selection of luxury and performance vehicles in Malaysia.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="inventory.html">Inventory</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Jalan Tun Razak, KL</li>
+                        <li><i class="fas fa-phone-alt"></i> +60 3-1234 5678</li>
+                        <li><i class="fas fa-envelope"></i> bookings@autonation.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoNation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Confirmation Modal -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Booking Confirmed!</h2>
+            <p id="confirmationMessage"></p>
+            <div class="modal-buttons">
+                <button class="btn" id="printReceipt">Print Receipt</button>
+                <button class="btn btn-outline" id="newBooking">New Booking</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Test Drive | AutoNation</title>
+    <link rel="stylesheet" href="styles/home_style.css">
+    <link rel="stylesheet" href="styles/testdrive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-car"></i>
+                <span>AutoNation</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="colorblind-toggle">
+            <button id="colorblindToggle" class="cb-toggle-btn" aria-label="Toggle colorblind mode">
+                <span class="cb-icon">
+                    <i class="fas fa-eye"></i>
+                </span>
+                <span class="cb-label">Colorblind Mode</span>
+            </button>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="booking-hero">
+        <div class="container hero-content">
+            <h1>Book Your Test Drive</h1>
+            <p>Experience your dream car first-hand with our professional test drive service</p>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Test Drive Booking</h2>
+                <p>Fill out the form below to schedule your test drive</p>
+            </div>
+            
+            <form id="bookingForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                        <span class="error-message" id="firstNameError">Please enter your first name</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                        <span class="error-message" id="lastNameError">Please enter your last name</span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError">Please enter a valid email address</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                        <span class="error-message" id="phoneError">Please enter your phone number</span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="carModel">Car Model *</label>
+                        <select id="carModel" name="carModel" required>
+                            <option value="">Select a car model</option>
+                            <option value="mercedes-s-class">Mercedes S-Class</option>
+                            <option value="toyota-harrier">Toyota Harrier</option>
+                            <option value="bmw-5-series">BMW 5 Series</option>
+                            <option value="audi-q5">Audi Q5</option>
+                            <option value="lexus-rx">Lexus RX</option>
+                        </select>
+                        <span class="error-message" id="carModelError">Please select a car model</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="preferredDate">Preferred Date *</label>
+                        <input type="date" id="preferredDate" name="preferredDate" required>
+                        <span class="error-message" id="preferredDateError">Please select a date</span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="preferredTime">Preferred Time *</label>
+                        <select id="preferredTime" name="preferredTime" required>
+                            <option value="">Select a time</option>
+                            <option value="09:00-11:00">9:00 AM - 11:00 AM</option>
+                            <option value="11:00-13:00">11:00 AM - 1:00 PM</option>
+                            <option value="13:00-15:00">1:00 PM - 3:00 PM</option>
+                            <option value="15:00-17:00">3:00 PM - 5:00 PM</option>
+                        </select>
+                        <span class="error-message" id="preferredTimeError">Please select a time slot</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="branchLocation">Branch Location *</label>
+                        <select id="branchLocation" name="branchLocation" required>
+                            <option value="">Select a location</option>
+                            <option value="kuala-lumpur">Kuala Lumpur</option>
+                            <option value="petaling-jaya">Petaling Jaya</option>
+                            <option value="subang-jaya">Subang Jaya</option>
+                            <option value="puchong">Puchong</option>
+                            <option value="cheras">Cheras</option>
+                        </select>
+                        <span class="error-message" id="branchLocationError">Please select a branch</span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="additionalNotes">Additional Notes</label>
+                    <textarea id="additionalNotes" name="additionalNotes" rows="3" placeholder="Any special requests or requirements..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Book Test Drive</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Test Drive Benefits Section -->
+    <section class="benefits section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Test Drive With Us?</h2>
+                <p>Experience the AutoNation difference</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3>Latest Models</h3>
+                    <p>Test drive the newest vehicles with the latest features and technology</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Expert Guidance</h3>
+                    <p>Our knowledgeable staff will help you understand all the features</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Custom Routes</h3>
+                    <p>Choose routes that match your typical driving conditions</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Flexible Scheduling</h3>
+                    <p>Book at your convenience, including weekends</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-car"></i>
+                        <span>AutoNation</span>
+                    </div>
+                    <p>Premium car dealership offering the best selection of luxury and performance vehicles in Malaysia.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="inventory.html">Inventory</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Jalan Tun Razak, KL</li>
+                        <li><i class="fas fa-phone-alt"></i> +60 3-1234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@autonation.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoNation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/testdrive.js"></script>
+</body>
+</html>

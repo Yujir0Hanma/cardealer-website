@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoNation | Premium Car Dealership</title>
+    <link rel="stylesheet" href="styles/home_style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+    <div class="container navbar-container">
+        <a href="index.html" class="logo">
+            <i class="fas fa-car"></i>
+            <span>AutoNation</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown">
+                <a href="inventory.html">Inventory <i class="fas fa-chevron-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="inventory.html">Vehicles</a></li>
+                    <li><a href="testdrive.html">Test Drive</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="colorblind-toggle">
+            <button id="colorblindToggle" class="cb-toggle-btn" aria-label="Toggle colorblind mode">
+                <span class="cb-icon">
+                    <i class="fas fa-eye"></i>
+                </span>
+                <span class="cb-label">Colorblind Mode</span>
+            </button>
+        </div>
+        
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Premium <span>Car Dealership</span> Experience</h1>
+            <p>Discover your dream car from our exclusive collection of luxury and performance vehicles</p>
+            <div class="hero-buttons">
+                <a href="inventory.html" class="btn">Browse Inventory</a>
+                <a href="testdrive.html" class="btn btn-outline">Book a Test Drive</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>About AutoNation</h2>
+                <p>Your trusted partner in finding the perfect vehicle for your lifestyle</p>
+            </div>
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="images/showroom.jpg" alt="AutoNation Showroom">
+                </div>
+                <div class="about-content">
+                    <h2>Our <span>Story</span></h2>
+                    <p>Founded in 2010, AutoNation has grown to become one of Malaysia's premier car dealerships. We specialize in providing high-quality new and pre-owned vehicles with exceptional customer service.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Certified Quality</h4>
+                                <p>All our vehicles undergo rigorous 150-point inspection</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-hand-holding-usd"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Best Value</h4>
+                                <p>Competitive pricing and flexible financing options</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Preview Section -->
+    <section class="inventory section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Inventory</h2>
+                <p>Explore our carefully curated selection of premium vehicles</p>
+            </div>
+            <div class="inventory-grid">
+                <!-- Car 1 -->
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/cars/mercedes-benz.png" alt="Mercedes S-Class">
+                        <span class="car-badge">New Arrival</span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-meta">
+                            <h3 class="car-make">Mercedes S-Class</h3>
+                            <div class="car-price">RM 650,000</div>
+                        </div>
+                        <div class="car-specs">
+                            <span class="car-spec"><i class="fas fa-tachometer-alt"></i> 3.0L V6</span>
+                            <span class="car-spec"><i class="fas fa-cogs"></i> Automatic</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="inventory/mercedes-benz.html" class="car-btn car-btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Car 2 -->
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/cars/toyota-harrier.jpg" alt="Toyota Harrier">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-meta">
+                            <h3 class="car-make">Toyota Harrier</h3>
+                            <div class="car-price">RM 280,000</div>
+                        </div>
+                        <div class="car-specs">
+                            <span class="car-spec"><i class="fas fa-tachometer-alt"></i> 2.5L Hybrid</span>
+                            <span class="car-spec"><i class="fas fa-cogs"></i> Automatic</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="inventory/toyota-harrier.html" class="car-btn car-btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Car 3 -->
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="images/cars/range-rover.jpg" alt="Range Rover">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-meta">
+                            <h3 class="car-make">Range Rover</h3>
+                            <div class="car-price">RM 270,000</div>
+                        </div>
+                        <div class="car-specs">
+                            <span class="car-spec"><i class="fas fa-tachometer-alt"></i> 4.4L SWB Autobiography</span>
+                            <span class="car-spec"><i class="fas fa-cogs"></i> Automatic</span>
+                        </div>
+                        <div class="car-actions">
+                            <a href="inventory/range-rover.html" class="car-btn car-btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 50px;">
+                <a href="inventory.html" class="btn">View Full Inventory</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+<section class="testimonials section-padding">
+    <div class="container">
+        <div class="section-title">
+            <h2>What Our Customers Say</h2>
+            <p>Hear from our satisfied customers about their AutoNation experience</p>
+        </div>
+
+        <!-- Customer 1 Review -->
+        <div class="testimonial-item">
+            <div class="testimonial-text">
+                <i class="fas fa-quote-left quote-icon"></i>
+                AutoNation made the car buying process so easy and stress-free. Their team was knowledgeable and helped me find the perfect SUV for my family.
+            </div>
+            <div class="testimonial-author">
+                <div class="author-image">
+                    <img src="images/review/sarahlim.png" alt="Sarah Lim">
+                </div>
+                <div class="author-info">
+                    <h4>Sarah Lim</h4>
+                    <p>Mercedes GLC Owner</p>
+                    <div class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Customer 2 Review -->
+        <div class="testimonial-item">
+            <div class="testimonial-text">
+                <i class="fas fa-quote-left quote-icon"></i>
+                Excellent service! The sales representative went above and beyond to help me get my dream car at a great price.
+            </div>
+            <div class="testimonial-author">
+                <div class="author-image">
+                    <img src="images/review/johntan.jpg" alt="John Tan">
+                </div>
+                <div class="author-info">
+                    <h4>John Tan</h4>
+                    <p>BMW 5 Series Owner</p>
+                    <div class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Customer 3 Review -->
+        <div class="testimonial-item">
+            <div class="testimonial-text">
+                <i class="fas fa-quote-left quote-icon"></i>
+                The after-sales service is exceptional. They remembered all my preferences when I came back for servicing.
+            </div>
+            <div class="testimonial-author">
+                <div class="author-image">
+                    <img src="images/review/aisharahman.jpg" alt="Aisha Rahman">
+                </div>
+                <div class="author-info">
+                    <h4>Aisha Rahman</h4>
+                    <p>Toyota Harrier Owner</p>
+                    <div class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-car"></i>
+                        <span>AutoNation</span>
+                    </div>
+                    <p>Premium car dealership offering the best selection of luxury and performance vehicles in Malaysia.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="inventory.html">Inventory</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Jalan Tun Razak, KL</li>
+                        <li><i class="fas fa-phone-alt"></i> +60 3-1234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@autonation.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoNation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

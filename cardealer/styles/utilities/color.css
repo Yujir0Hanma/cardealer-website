@@ -1,0 +1,42 @@
+:root {
+    /* Primary Colors */
+    --color-primary: #2a2d3e;
+    --color-primary-light: #3a3e54;
+    --color-primary-dark: #1a1c28;
+    
+    /* Secondary Colors */
+    --color-secondary: #f05454;
+    --color-secondary-light: #ff6b6b;
+    --color-secondary-dark: #d13d3d;
+    
+    /* Accent Colors */
+    --color-accent: #42b883;
+    --color-accent-light: #5dd69e;
+    --color-accent-dark: #2e9a6a;
+    
+    /* Neutral Colors */
+    --color-light: #f8f9fa;
+    --color-light-gray: #e9ecef;
+    --color-gray: #adb5bd;
+    --color-dark-gray: #495057;
+    --color-dark: #212529;
+    
+    /* Text Colors */
+    --color-text: #333333;
+    --color-text-light: #6c757d;
+    --color-text-on-dark: #ffffff;
+    
+    /* Status Colors */
+    --color-success: #28a745;
+    --color-warning: #ffc107;
+    --color-error: #dc3545;
+    --color-info: #17a2b8;
+}
+
+/* Colorblind Mode */
+.colorblind {
+    --color-primary: #000000;
+    --color-secondary: #0072B2;
+    --color-accent: #D55E00;
+    --color-success: #009E73;
+}
